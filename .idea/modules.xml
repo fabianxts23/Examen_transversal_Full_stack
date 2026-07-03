@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Batalla/Batalla.iml" filepath="$PROJECT_DIR$/Batalla/Batalla.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Examen_transversal.iml" filepath="$PROJECT_DIR$/.idea/Examen_transversal.iml" />
+    </modules>
+  </component>
+</project>

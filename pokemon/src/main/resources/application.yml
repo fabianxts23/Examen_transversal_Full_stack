@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: pokemon
+  config:
+    import: optional:configserver:http://localhost:8888

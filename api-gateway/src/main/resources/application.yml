@@ -1,0 +1,82 @@
+server:
+  port: 9090
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: entrenador
+              uri: lb://entrenador
+              predicates:
+                - Path=/api/v1/entrenadores/**, /v3/api-docs/entrenador
+              filters:
+                - RewritePath=/v3/api-docs/entrenador, /v3/api-docs
+
+            - id: centro-medico
+              uri: lb://CENTROMEDICO
+              predicates:
+                - Path=/api/v1/centrosmedicos/**, /v3/api-docs/centros-medico
+              filters:
+                - RewritePath=/v3/api-docs/centros-medico, /v3/api-docs
+
+            - id: pokemon
+              uri: lb://pokemon
+              predicates:
+                - Path=/api/v1/pokemon/**, /v3/api-docs/pokemon
+              filters:
+                - RewritePath=/v3/api-docs/pokemon, /v3/api-docs
+
+
+            - id: region
+              uri: lb://region
+              predicates:
+                - Path=/api/v1/regiones/**, /v3/api-docs/regiones
+              filters:
+                - RewritePath=/v3/api-docs/regiones, /v3/api-docs
+
+            - id: batalla
+              uri: lb://batalla
+              predicates:
+                - Path=/api/v1/batalla/**, /v3/api-docs/batalla
+              filters:
+                - RewritePath=/v3/api-docs/batalla, /v3/api-docs
+
+            - id: mision
+              uri: lb://MISION-SERVIES
+              predicates:
+                - Path=/api/v1/misiones/**, /v3/api-docs/misiones
+              filters:
+                - RewritePath=/v3/api-docs/misiones, /v3/api-docs
+
+            - id: Perfil
+              uri: lb://PERFIL-SERVICE
+              predicates:
+                - Path=/api/v1/perfiles/**, /v3/api-docs/perfiles
+              filters:
+                - RewritePath=/v3/api-docs/perfiles, /v3/api-docs
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    urls:
+      - name: Entrenador
+        url: /v3/api-docs/entrenador
+      - name: Centro-Medico
+        url: /v3/api-docs/centros-medico
+      - name: Pokemon
+        url: /v3/api-docs/pokemon
+      - name: Regiones
+        url: /v3/api-docs/regiones
+      - name: Batallas
+        url: /v3/api-docs/batalla
+      - name: Misiones
+        url: /v3/api-docs/misiones
+      - name: Perfiles
+        url: /v3/api-docs/perfiles
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_CLIENT_SERVICEURL_DEFAULTZONE:http://localhost:8761/eureka/}

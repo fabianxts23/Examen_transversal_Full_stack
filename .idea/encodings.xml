@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Batalla/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Centros-Medico/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Entrenador/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Eureka/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/EurekaService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/MaestroPokemon/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Mision/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Perfil/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Region/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Ruta/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/api-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/config-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pokemon/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/reportes-service/src/main/java" charset="UTF-8" />
+  </component>
+</project>

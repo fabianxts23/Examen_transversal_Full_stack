@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="apigateway" />
+        <module name="api-gateway" />
+        <module name="config-server" />
+        <module name="Eureka" />
+      </profile>
+      <profile name="Annotation profile for reportes-service" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
+        </processorPath>
+        <module name="reportes-service" />
+        <module name="Entrenador" />
+        <module name="Mision" />
+        <module name="pokemon" />
+        <module name="Perfil" />
+        <module name="Batalla" />
+        <module name="centroMedico" />
+        <module name="Region" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Centros-Medico" target="25" />
+      <module name="MaestroPokemon" target="25" />
+      <module name="Ruta" target="25" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Batalla" options="-parameters" />
+      <module name="Centros-Medico" options="-parameters" />
+      <module name="Entrenador" options="-parameters" />
+      <module name="Eureka" options="-parameters" />
+      <module name="EurekaService" options="-parameters" />
+      <module name="MaestroPokemon" options="-parameters" />
+      <module name="Mision" options="-parameters" />
+      <module name="Perfil" options="-parameters" />
+      <module name="Region" options="-parameters" />
+      <module name="Ruta" options="-parameters" />
+      <module name="api-gateway" options="-parameters" />
+      <module name="apigateway" options="-parameters" />
+      <module name="centroMedico" options="-parameters" />
+      <module name="config-server" options="-parameters" />
+      <module name="pokemon" options="-parameters" />
+      <module name="reportes-service" options="-parameters" />
+    </option>
+  </component>
+</project>
